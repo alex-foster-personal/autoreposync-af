@@ -4,6 +4,8 @@ A small bash daemon that keeps the checkouts of a git repository fast-forwarded 
 
 Started Mon 31 Aug 2026 as a private tool. This public copy was cleaned up and published, with a fresh history, on Wed 23 Dec 2026.
 
+![One pass updates the idle copies of a repository on three machines, leaves the one with unfinished work alone, and updates it once it is tidy.](docs/demo.svg)
+
 ## Requirements
 
 - macOS or Linux, with bash (3.2 or newer), git, ssh, awk and the usual POSIX tools.
