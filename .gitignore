@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.log
+*.pid
+status.json
+*.conf
+!examples/example.conf
